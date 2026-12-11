@@ -48,12 +48,6 @@ The exact appearance of the interface and browser print dialog may vary by brows
 
 The script is intended to run locally in your browser on ChatGPT pages. It does not require a third-party service to generate the PDF. As with any userscript, install it only from a source you trust and review the code if you have concerns.
 
-## Version
-
-**Current version: 1.7.1**
-
-The userscript's version is shown in its metadata header.
-
 ## Repository
 
 [PenguinSoupX/chatgpt-conversation-to-pdf](https://github.com/PenguinSoupX/chatgpt-conversation-to-pdf)
