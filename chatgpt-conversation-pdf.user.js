@@ -2,10 +2,12 @@
 // ==UserScript==
 // @name         ChatGPT Conversation to PDF
 // @namespace    chatgpt-conversation-pdf
-// @version      1.7.1
+// @version      1.7.2
 // @description  Retrieve, preview, selectively export and save ChatGPT conversations as PDF documents.
 // @match        https://chatgpt.com/*
 // @grant        none
+// @updateURL    https://raw.githubusercontent.com/PenguinSoupX/chatgpt-conversation-to-pdf/master/chatgpt-conversation-pdf.user.js
+// @downloadURL  https://raw.githubusercontent.com/PenguinSoupX/chatgpt-conversation-to-pdf/master/chatgpt-conversation-pdf.user.js
 // ==/UserScript==
 
 (() => {
